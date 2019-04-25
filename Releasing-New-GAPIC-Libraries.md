@@ -1,0 +1,1 @@
+This document outlines the steps involved in releasing auto-generated GRPC-based client libraries.
